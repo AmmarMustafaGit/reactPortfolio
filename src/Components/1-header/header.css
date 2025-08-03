@@ -1,0 +1,133 @@
+header.flex{
+    justify-content: space-between;
+    padding: 1.2rem 2.4rem;
+}
+header.flex nav{
+    background-color: var(--bgHeader);
+    padding: 0.77rem 1.6rem;
+    border-radius: 55px;
+    border: 1px solid var(--border);
+    box-shadow: 1px 1px 20px rgba(53, 50, 50, 0.592);
+}
+header ul.flex{
+    gap: 16px;
+}
+header ul li a{
+    color: var(--title);
+    opacity: 0.9;
+    font-size: 0.88rem;
+}
+header button{
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+header ul li a:hover{
+    color: oklch(77.7% .152 181.912);
+    opacity: 1;
+}
+
+header button.menu{
+    display: none;
+}
+/* ICONS Buttons*/
+
+header .icon-menu, header button.mode{
+    background-color: var(--bgHeader);
+    height: 2.2rem;
+    width: 2.2rem;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    color: var(--subtitle);
+    border: 1px solid rgba(255, 255, 255, 0.249);
+    transition: 0.2s;
+    
+}
+header button.mode{
+    box-shadow: 1px 1px 40px rgb(237, 237, 237);
+}
+.light header button.mode{
+    box-shadow: 4px 4px 40px rgb(255, 165, 0), -4px -4px 40px rgb(255, 165, 0);
+}
+.light header button.mode:hover{
+    box-shadow: 3px 3px 30px rgb(255, 165, 0), -3px -3px 30px rgb(255, 165, 0);
+}
+header .icon-sun{
+    color: rgb(255, 165, 0);
+}
+header .icon-menu:hover, header button.mode:hover{
+    color: var(--title);
+}
+header .icon-close{
+    font-size: 1.2rem;
+    color: var(--subtitle);
+    transition: 0.3s;
+}
+header .icon-close:hover{
+    color: rgb(185, 19, 19);
+    transform: rotate(180deg);
+}
+
+
+/* MODAL == POP UP */
+
+header .fixed{
+    position: fixed;
+    /* top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0; */
+    inset: 0;
+    z-index: 999;
+    backdrop-filter: blur(7px); /* إضافة ضبابية للخلفية */
+}
+
+
+
+@keyframes mymove {
+    0% {scale: 0;}
+    60% {scale: 1.2;}
+    100% {scale: 1;}
+}
+
+header .fixed ul.modal{
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 2rem;
+    border-radius: 1.5rem;
+    padding: 1rem 2rem;
+    background-color: var(--secondary);
+    border: 1px solid var(--border);
+    animation: mymove 0.7s 1;
+}
+header .fixed ul.modal li:not(:last-child){
+    border-bottom: 1px solid var(--border);
+}
+header .fixed ul.modal li:first-child{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: none;
+}
+header .fixed ul.modal li:first-child p{
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: oklch(70.5% .015 286.067);
+}
+header .fixed ul.modal li{
+    padding-bottom: 0.8rem;
+    padding-top: 0.8rem;
+}
+header .fixed ul.modal li a{
+    font-size: 0.94rem;
+}
+@media (max-width: 768px){
+    header.flex nav{
+        display: none;
+    }
+    header button.menu{
+    display: block;
+    }
+    
+}

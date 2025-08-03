@@ -1,0 +1,138 @@
+main.flex {
+    gap: 2.6rem;
+    align-items: start;
+}
+
+/* ===============================
+    1. Left Section ==> Buttons
+==================================*/
+main.flex section.left-section.flex {
+    flex-direction: column;
+    gap: 15px;
+}
+
+main.flex section.left-section.flex button {
+    width: 11rem;
+    padding: 0.75rem 0;
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 500;
+    background-color: rgba(36, 37, 46, 1);
+    opacity: 0.5;
+    border-radius: 5px;
+    transition: 0.3s;
+    box-shadow: -5px 5px 15px #ffffff26;
+    border: 1px solid rgb(63 63 70);
+}
+
+main.flex section.left-section.flex button:hover {
+    opacity: 1;
+}
+
+main.flex section.left-section.flex button.active {
+    opacity: 1;
+    letter-spacing: 0.6px;
+    padding: 0.8rem 0;
+    border: 1px solid var(--blue);
+}
+
+/* ===============================
+    2. Right Section ==> Cards
+==================================*/
+main.flex section.right-section.flex {
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 35px;
+    row-gap: 2rem;
+    flex-grow: 1;
+}
+
+main.flex .card {
+    border: 1px solid var(--blue);
+    padding: 5px;
+    border-radius: 5px;
+    transition: 0.3s;
+    background-image: linear-gradient(rgba(255, 255, 255, 0),
+            rgba(255, 255, 255, 0.084))
+}
+
+main.flex .card img {
+    border-radius: 5px;
+}
+
+main.flex .card:hover {
+    border-color: var(--blue);
+    rotate: 1deg;
+    scale: 1.01;
+    box-shadow: 5px 10px 20px oklch(70.925% 0.12425 182.006 / 0.584);
+}
+
+main.flex .card .box {
+    padding: 1rem 0.4rem;
+}
+
+main.flex .card .box .title {
+    color: var(--title);
+    text-transform: capitalize;
+}
+
+main.flex .card .box .sub-title {
+    color: var(--subtitle);
+    font-size: 0.85rem;
+    margin-top: 0.7rem;
+    margin-bottom: 1.1rem;
+    line-height: 17px;
+}
+
+main.flex .card .box .card-footer {
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+main.flex .card .box .card-footer .icons {
+    gap: 16px;
+    color: var(--subtitle);
+    font-size: 1.2rem;
+}
+
+.card-footer .icons .icon-link,
+.card-footer .icons .icon-github {
+    transition: 0.3s;
+}
+
+.card-footer .icons .icon-link:hover,
+.card-footer .icons .icon-github:hover {
+    color: var(--icon-hover);
+    cursor: pointer;
+}
+
+.card-footer a.link {
+    font-size: 0.9rem;
+    color: var(--blue);
+    margin-right: 10px;
+}
+
+.card-footer a.link .icon-arrow-right {
+    align-self: self-end;
+    font-size: 15px;
+    padding-left: 2px;
+}
+
+@media(max-width: 600px) {
+    main.flex {
+        flex-direction: column;
+        gap: 2.64rem;
+        align-items: center;
+    }
+    main.flex section.left-section.flex {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+main.flex section.left-section.flex button {
+    width: 7rem;
+    padding: 0.8rem 0;
+    font-size: 0.9rem;
+}
+}
